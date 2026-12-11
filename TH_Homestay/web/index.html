@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f0">
+  <title>TH Homestay</title>
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="stylesheet" href="/website.css">
+  <script src="/website.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Đến nội dung</a>
+  <header class="site-header">
+    <div class="shell site-header-inner">
+      <a href="#phong" class="brand" aria-label="TH Homestay, trang chủ">
+        <span class="monogram" aria-hidden="true">TH</span><span>TH Homestay</span>
+      </a>
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="#phong" data-nav="phong">Tìm phòng</a>
+        <a href="#chi-nhanh" data-nav="chi-nhanh">Chi nhánh</a>
+        <a href="#tra-cuu" data-nav="tra-cuu">Tra cứu</a>
+        <a href="#ho-tro" data-nav="ho-tro">Hỗ trợ</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" type="button" id="theme" aria-label="Bật giao diện tối" title="Đổi giao diện"><span aria-hidden="true">☾</span></button>
+        <a class="button outline staff-link" href="#nhan-vien" data-nav="nhan-vien">Nhân viên</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1" aria-busy="true">
+    <div class="shell loading">Đang tải phòng…</div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a href="#phong" class="brand"><span class="monogram" aria-hidden="true">TH</span><span>TH Homestay</span></a>
+      <div id="footer-hotline"></div>
+      <a href="#tra-cuu">Tra cứu đặt phòng</a>
+    </div>
+  </footer>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-bar">
+      <h2 id="dialog-title"></h2>
+      <button class="icon-button" type="button" data-cmd="close" aria-label="Đóng" title="Đóng">×</button>
+    </div>
+    <p id="dialog-error" class="form-error" role="alert" hidden></p>
+    <div id="dialog-body"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>
